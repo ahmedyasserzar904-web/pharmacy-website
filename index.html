@@ -1,0 +1,1605 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Mohamed Hosny Pharmacy</title>
+
+<style>
+/* ================= GENERAL SETTINGS ================= */
+:root {
+    --burgundy: #590d22;
+    --pink: #fff0f3;
+    --red: #b22222;
+    --gold: #E6DCC7;
+    --white: #ffffff;
+    --dark: #28212a;
+    --gray: #777;
+    --shadow: 0 8px 25px rgba(89,13,34,.10);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    scroll-padding-top: 95px;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #fffafb;
+    color: var(--dark);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button {
+    cursor: pointer;
+    font-family: inherit;
+}
+
+section {
+    padding: 85px 7%;
+}
+
+.section-title {
+    text-align: center;
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    color: var(--burgundy);
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: var(--gray);
+}
+
+.container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* ================= HEADER ================= */
+
+header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    background: rgba(255,255,255,.97);
+    box-shadow: 0 3px 15px rgba(0,0,0,.08);
+}
+
+.header-top {
+    background: var(--burgundy);
+    color: white;
+    text-align: center;
+    padding: 5px;
+    font-size: 12px;
+}
+
+.navbar {
+    max-width: 1500px;
+    margin: auto;
+    padding: 12px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.logo h2 {
+    color: var(--red);
+    font-size: 22px;
+    font-weight: 900;
+    line-height: 1.2;
+}
+
+.logo p {
+    color: #8d795c;
+    font-size: 11px;
+    letter-spacing: 1px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 18px;
+    align-items: center;
+}
+
+.nav-links a {
+    font-size: 13px;
+    font-weight: bold;
+    transition: .3s;
+}
+
+.nav-links a:hover {
+    color: var(--red);
+}
+
+.nav-links a:focus {
+    color: var(--red);
+}
+
+.menu-toggle {
+    display: none;
+}
+
+.menu-label {
+    display: none;
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 720px;
+    padding-top: 160px;
+    background:
+    linear-gradient(90deg,rgba(45,5,20,.90),rgba(89,13,34,.65)),
+    url("https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=1600")
+    center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+}
+
+.hero-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: clamp(35px,5vw,60px);
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.hero h1 span {
+    color: #ffbdc9;
+}
+
+.hero h3 {
+    color: var(--gold);
+    font-size: 20px;
+    margin-bottom: 18px;
+}
+
+.hero p {
+    font-size: 16px;
+    max-width: 600px;
+    margin-bottom: 30px;
+    color: #f5e8ec;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: .3s;
+    margin: 5px;
+}
+
+.btn-primary {
+    background: var(--burgundy);
+    color: white;
+}
+
+.btn-light {
+    background: white;
+    color: var(--burgundy);
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow);
+}
+
+.btn:active {
+    transform: scale(.96);
+}
+
+/* ================= FEATURES ================= */
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 20px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+.feature {
+    background: white;
+    text-align: center;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+}
+
+.feature .icon {
+    font-size: 35px;
+}
+
+.feature h3 {
+    color: var(--burgundy);
+    margin: 10px 0;
+}
+
+/* ================= PRODUCTS ================= */
+
+.products-section {
+    background: var(--pink);
+}
+
+.search-box {
+    display: flex;
+    max-width: 650px;
+    margin: 0 auto 30px;
+    background: white;
+    padding: 8px;
+    border-radius: 10px;
+    box-shadow: var(--shadow);
+}
+
+.search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    padding: 12px;
+    min-width: 0;
+}
+
+.search-box button {
+    border: none;
+    background: var(--burgundy);
+    color: white;
+    padding: 12px 22px;
+    border-radius: 7px;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 35px;
+}
+
+.filter {
+    background: white;
+    border: 1px solid #ead4da;
+    color: var(--burgundy);
+    padding: 9px 18px;
+    border-radius: 30px;
+    font-size: 13px;
+}
+
+.filter:focus,
+.filter:hover {
+    background: var(--burgundy);
+    color: white;
+}
+
+.price-note {
+    text-align: center;
+    font-size: 12px;
+    color: var(--gray);
+    margin-bottom: 25px;
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap: 23px;
+}
+
+.product-card {
+    background: white;
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+    transition: .35s;
+    border: 2px solid transparent;
+}
+
+.product-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    border-color: var(--burgundy);
+    box-shadow: 0 15px 30px rgba(89,13,34,.18);
+}
+
+.product-image {
+    height: 230px;
+    background: #fff7f8;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.product-card:hover img {
+    transform: scale(1.08);
+}
+
+.product-info {
+    padding: 18px;
+}
+
+.product-info .brand {
+    color: var(--red);
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.product-info h3 {
+    color: var(--burgundy);
+    font-size: 17px;
+    margin: 5px 0;
+}
+
+.product-info p {
+    font-size: 12px;
+    color: var(--gray);
+    min-height: 40px;
+}
+
+.product-price {
+    color: var(--red);
+    font-size: 19px;
+    font-weight: bold;
+    margin: 12px 0;
+}
+
+.product-actions {
+    display: flex;
+    gap: 7px;
+}
+
+.product-actions a {
+    text-align: center;
+    flex: 1;
+    font-size: 11px;
+    padding: 10px 5px;
+    border-radius: 6px;
+    font-weight: bold;
+}
+
+.view-btn {
+    border: 1px solid var(--burgundy);
+    color: var(--burgundy);
+}
+
+.cart-btn {
+    background: var(--burgundy);
+    color: white;
+}
+
+/* ================= COSMETICS ================= */
+
+.cosmetics-section {
+    background: white;
+}
+
+.category-grid {
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 18px;
+}
+
+.category-card {
+    padding: 28px 12px;
+    text-align: center;
+    background: var(--pink);
+    border-radius: 12px;
+    transition: .3s;
+}
+
+.category-card:hover {
+    background: var(--burgundy);
+    color: white;
+    transform: translateY(-5px);
+}
+
+.category-card .icon {
+    font-size: 35px;
+}
+
+.category-card h3 {
+    font-size: 15px;
+    margin-top: 8px;
+}
+
+/* ================= ABOUT ================= */
+
+.about-section {
+    background: var(--pink);
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 18px;
+    box-shadow: var(--shadow);
+}
+
+.about-text h2 {
+    color: var(--burgundy);
+    font-size: 34px;
+    margin-bottom: 15px;
+}
+
+.about-text p {
+    color: #62545a;
+    margin-bottom: 15px;
+}
+
+.about-text h3 {
+    color: var(--red);
+}
+
+/* ================= CUSTOMER INFORMATION ================= */
+
+.customer-section {
+    background: white;
+}
+
+.form-container {
+    max-width: 750px;
+    margin: auto;
+    background: var(--pink);
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.form-group {
+    margin-bottom: 17px;
+}
+
+.form-group.full {
+    grid-column: 1/-1;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    color: var(--burgundy);
+    margin-bottom: 7px;
+}
+
+.form-group input,
+.form-group textarea,
+.form-group select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #e5c9d0;
+    border-radius: 8px;
+    outline: none;
+    background: white;
+    font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group textarea:focus,
+.form-group select:focus {
+    border-color: var(--burgundy);
+    box-shadow: 0 0 0 3px rgba(89,13,34,.08);
+}
+
+.form-group textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 14px;
+    background: var(--burgundy);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+/* ================= COMPLAINTS ================= */
+
+.complaints-section {
+    background: var(--pink);
+}
+
+.complaint-phone {
+    text-align: center;
+    background: white;
+    max-width: 600px;
+    margin: 0 auto 25px;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.complaint-phone h3 {
+    color: var(--burgundy);
+}
+
+/* ================= SUPPORT ================= */
+
+.support-section {
+    background: white;
+}
+
+.support-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.support-card {
+    background: var(--pink);
+    padding: 30px;
+    border-radius: 14px;
+    text-align: center;
+    transition: .3s;
+}
+
+.support-card:hover {
+    transform: translateY(-5px);
+}
+
+.support-card .icon {
+    font-size: 40px;
+}
+
+.support-card h3 {
+    color: var(--burgundy);
+    margin: 12px 0;
+}
+
+.faq {
+    max-width: 800px;
+    margin: 40px auto 0;
+}
+
+.faq details {
+    padding: 18px;
+    background: var(--pink);
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.faq summary {
+    color: var(--burgundy);
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* ================= CART ================= */
+
+.cart-section {
+    background: var(--pink);
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.cart-table th,
+.cart-table td {
+    padding: 15px 10px;
+    text-align: center;
+    border-bottom: 1px solid #eee;
+    font-size: 13px;
+}
+
+.cart-table th {
+    background: var(--burgundy);
+    color: white;
+}
+
+.cart-total {
+    background: white;
+    padding: 22px;
+    text-align: right;
+    margin-top: 15px;
+    border-radius: 10px;
+}
+
+.cart-total h3 {
+    color: var(--burgundy);
+}
+
+.demo-note {
+    font-size: 12px;
+    color: var(--gray);
+    margin-top: 12px;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    background: var(--burgundy);
+    color: white;
+    padding: 55px 7% 20px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 35px;
+    margin-bottom: 35px;
+}
+
+footer h2,
+footer h3 {
+    margin-bottom: 15px;
+}
+
+footer p,
+footer a {
+    color: #f0dfe4;
+    font-size: 13px;
+}
+
+.footer-links a {
+    display: block;
+    margin-bottom: 9px;
+}
+
+.footer-links a:hover {
+    color: var(--gold);
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,.2);
+    text-align: center;
+    padding-top: 20px;
+    font-size: 12px;
+}
+
+/* ================= WHATSAPP ================= */
+
+.whatsapp {
+    position: fixed;
+    bottom: 22px;
+    right: 22px;
+    width: 58px;
+    height: 58px;
+    background: #25d366;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 29px;
+    z-index: 999;
+    box-shadow: 0 5px 15px rgba(0,0,0,.2);
+}
+
+/* ================= PRODUCT DETAILS ================= */
+
+.product-details {
+    background: white;
+}
+
+.details-card {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    max-width: 1000px;
+    margin: auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+}
+
+.details-card img {
+    width: 100%;
+    max-height: 400px;
+    object-fit: cover;
+    background: var(--pink);
+    border-radius: 12px;
+}
+
+.details-card h2 {
+    color: var(--burgundy);
+    margin-bottom: 12px;
+}
+
+.details-card ul {
+    padding-left: 20px;
+    margin: 15px 0;
+}
+
+.size-option {
+    display: inline-block;
+    padding: 10px 15px;
+    background: var(--pink);
+    border: 1px solid #e5c9d0;
+    border-radius: 7px;
+    margin: 5px;
+    cursor: pointer;
+}
+
+.size-option:focus,
+.size-option:hover {
+    background: var(--burgundy);
+    color: white;
+}
+
+.quantity {
+    padding: 10px;
+    width: 75px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:1100px) {
+    .nav-links {gap: 10px;}
+    .nav-links a {font-size: 11px;}
+    .product-grid {grid-template-columns: repeat(3,1fr);}
+}
+
+@media(max-width:850px) {
+    .menu-label {
+        display: block;
+        font-size: 25px;
+        color: var(--burgundy);
+        cursor: pointer;
+    }
+
+    .menu-toggle {
+        display: none;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: white;
+        padding: 20px;
+        box-shadow: var(--shadow);
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .menu-toggle:checked ~ .nav-links {
+        display: flex;
+    }
+
+    .nav-links a {
+        width: 100%;
+        padding: 8px;
+        font-size: 14px;
+    }
+
+    .features {grid-template-columns: repeat(2,1fr);}
+    .product-grid {grid-template-columns: repeat(2,1fr);}
+    .category-grid {grid-template-columns: repeat(3,1fr);}
+    .about-content {grid-template-columns: 1fr;}
+    .support-grid {grid-template-columns: 1fr 1fr;}
+    .footer-grid {grid-template-columns: 1fr 1fr;}
+}
+
+@media(max-width:550px) {
+    section {padding: 65px 5%;}
+    .hero {min-height: 650px;}
+    .hero h1 {font-size: 36px;}
+    .features {grid-template-columns: 1fr 1fr; gap: 10px;}
+    .product-grid {grid-template-columns: 1fr 1fr; gap: 10px;}
+    .product-image {height: 160px;}
+    .product-info {padding: 11px;}
+    .product-info h3 {font-size: 14px;}
+    .product-info p {font-size: 11px;}
+    .product-actions {flex-direction: column;}
+    .category-grid {grid-template-columns: 1fr 1fr;}
+    .support-grid {grid-template-columns: 1fr;}
+    .form-grid {grid-template-columns: 1fr;}
+    .form-group.full {grid-column: auto;}
+    .form-container {padding: 20px;}
+    .footer-grid {grid-template-columns: 1fr;}
+    .cart-table th,.cart-table td {padding: 9px 4px;font-size: 10px;}
+    .details-card {grid-template-columns: 1fr;padding: 15px;}
+    .navbar {padding: 12px 4%;}
+    .logo h2 {font-size: 17px;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="header-top">
+        Welcome to Dr. Mohamed Hosny Pharmacy | Your Health Is Our Priority
+    </div>
+
+    <nav class="navbar">
+        <a href="#home" class="logo">
+            <h2>Dr. Mohamed Hosny</h2>
+            <p>Managed by Dr. Mahmoud Hany</p>
+        </a>
+
+        <input type="checkbox" id="menu" class="menu-toggle">
+        <label for="menu" class="menu-label">☰</label>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#cosmetics">Cosmetics</a>
+            <a href="#about">About Us</a>
+            <a href="#customer">Customer Information</a>
+            <a href="#complaints">Complaints</a>
+            <a href="#support">Support</a>
+            <a href="#contact">Contact Us</a>
+            <a href="#cart">🛒 Cart</a>
+        </div>
+    </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+    <div class="container hero-content">
+        <div class="hero-icon">⚕️</div>
+        <h1>Welcome to <span>Dr. Mohamed Hosny Pharmacy</span></h1>
+        <h3>Your Health Is Our Priority. We Wish You a Speedy Recovery!</h3>
+        <p>
+            Your trusted destination for healthcare, cosmetics,
+            personal care, and pharmaceutical products.
+            We are always here to support your health and wellbeing.
+        </p>
+        <a href="#products" class="btn btn-light">Explore Products</a>
+        <a href="#contact" class="btn btn-primary">Contact Us</a>
+    </div>
+</section>
+
+<!-- FEATURES -->
+<div class="container features">
+    <div class="feature">
+        <div class="icon">💊</div>
+        <h3>Quality Products</h3>
+        <p>Trusted healthcare products.</p>
+    </div>
+    <div class="feature">
+        <div class="icon">❤️</div>
+        <h3>Customer Care</h3>
+        <p>Your satisfaction matters.</p>
+    </div>
+    <div class="feature">
+        <div class="icon">🧴</div>
+        <h3>Beauty Care</h3>
+        <p>Quality cosmetics and skincare.</p>
+    </div>
+    <div class="feature">
+        <div class="icon">📞</div>
+        <h3>Easy Support</h3>
+        <p>We are here to help you.</p>
+    </div>
+</div>
+
+<!-- PRODUCTS -->
+<section class="products-section" id="products">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Our Products</h2>
+        <p>Discover our collection of healthcare and beauty products.</p>
+    </div>
+
+    <div class="search-box">
+        <input type="search" placeholder="Search for a product or brand...">
+        <button type="button">🔍 Search</button>
+    </div>
+
+    <div class="filters">
+        <button class="filter">All Products</button>
+        <button class="filter">Hair Care</button>
+        <button class="filter">Skin Care</button>
+        <button class="filter">Body Care</button>
+        <button class="filter">Shampoo</button>
+        <button class="filter">Moisturizers</button>
+        <button class="filter">Sunscreen</button>
+    </div>
+
+    <p class="price-note">
+        * All displayed prices are sample placeholders in EGP and can be edited.
+    </p>
+
+    <div class="product-grid">
+
+        <!-- 1 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/capixy-shampoo.jpg" alt="Capixy Hair Shampoo">
+            </div>
+            <div class="product-info">
+                <span class="brand">CAPIXY</span>
+                <h3>Capixy Hair Shampoo</h3>
+                <p>Hair cleansing and care shampoo.</p>
+                <div class="product-price">250 EGP</div>
+                <div class="product-actions">
+                    <a href="#details1" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/clary-cream.jpg" alt="Clary Hair Cream">
+            </div>
+            <div class="product-info">
+                <span class="brand">CLARY</span>
+                <h3>Clary Hair Cream</h3>
+                <p>Hair moisturizing cream.</p>
+                <div class="product-price">180 EGP</div>
+                <div class="product-actions">
+                    <a href="#details2" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/nebula-serum.jpg" alt="Nebula Hair Serum">
+            </div>
+            <div class="product-info">
+                <span class="brand">NEBULA</span>
+                <h3>Nebula Hair Serum</h3>
+                <p>Hair serum for daily hair care.</p>
+                <div class="product-price">220 EGP</div>
+                <div class="product-actions">
+                    <a href="#details3" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/dove-lotion.jpg" alt="Dove Body Lotion">
+            </div>
+            <div class="product-info">
+                <span class="brand">DOVE</span>
+                <h3>Dove Body Lotion</h3>
+                <p>Daily body moisturizing lotion.</p>
+                <div class="product-price">190 EGP</div>
+                <div class="product-actions">
+                    <a href="#details4" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/strongville-spray.jpg" alt="Strongville Hair Spray">
+            </div>
+            <div class="product-info">
+                <span class="brand">STRONGVILLE</span>
+                <h3>Strongville Hair Spray</h3>
+                <p>Hair styling and care product.</p>
+                <div class="product-price">280 EGP</div>
+                <div class="product-actions">
+                    <a href="#details5" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/nivea-cream.jpg" alt="Nivea Soft Cream">
+            </div>
+            <div class="product-info">
+                <span class="brand">NIVEA</span>
+                <h3>Nivea Soft Cream</h3>
+                <p>Light moisturizing face and body cream.</p>
+                <div class="product-price">150 EGP</div>
+                <div class="product-actions">
+                    <a href="#details6" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/garnier-micellar.jpg" alt="Garnier Micellar Water">
+            </div>
+            <div class="product-info">
+                <span class="brand">GARNIER</span>
+                <h3>Garnier Micellar Water</h3>
+                <p>Facial cleansing water.</p>
+                <div class="product-price">230 EGP</div>
+                <div class="product-actions">
+                    <a href="#details7" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/loreal-conditioner.jpg" alt="L'Oreal Hair Conditioner">
+            </div>
+            <div class="product-info">
+                <span class="brand">L'OREAL</span>
+                <h3>L'Oreal Hair Conditioner</h3>
+                <p>Hair conditioning and softness.</p>
+                <div class="product-price">320 EGP</div>
+                <div class="product-actions">
+                    <a href="#details8" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/eva-cream.jpg" alt="Eva Skin Clinic Cream">
+            </div>
+            <div class="product-info">
+                <span class="brand">EVA</span>
+                <h3>Eva Skin Clinic Cream</h3>
+                <p>Daily skincare moisturizing cream.</p>
+                <div class="product-price">170 EGP</div>
+                <div class="product-actions">
+                    <a href="#details9" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/vaseline-jelly.jpg" alt="Vaseline Petroleum Jelly">
+            </div>
+            <div class="product-info">
+                <span class="brand">VASELINE</span>
+                <h3>Vaseline Petroleum Jelly</h3>
+                <p>Classic skin protection and moisture.</p>
+                <div class="product-price">100 EGP</div>
+                <div class="product-actions">
+                    <a href="#details10" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 11 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/johnsons-oil.jpg" alt="Johnson's Baby Oil">
+            </div>
+            <div class="product-info">
+                <span class="brand">JOHNSON'S</span>
+                <h3>Johnson's Baby Oil</h3>
+                <p>Gentle body moisturizing oil.</p>
+                <div class="product-price">140 EGP</div>
+                <div class="product-actions">
+                    <a href="#details11" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 12 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/pantene-shampoo.jpg" alt="Pantene Shampoo">
+            </div>
+            <div class="product-info">
+                <span class="brand">PANTENE</span>
+                <h3>Pantene Shampoo</h3>
+                <p>Daily shampoo for hair cleansing.</p>
+                <div class="product-price">160 EGP</div>
+                <div class="product-actions">
+                    <a href="#details12" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 13 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/head-shoulders-shampoo.jpg" alt="Head and Shoulders Anti-Dandruff Shampoo">
+            </div>
+            <div class="product-info">
+                <span class="brand">HEAD & SHOULDERS</span>
+                <h3>Anti-Dandruff Shampoo</h3>
+                <p>Anti-dandruff hair cleansing shampoo.</p>
+                <div class="product-price">210 EGP</div>
+                <div class="product-actions">
+                    <a href="#details13" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 14 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/bioderma-sensibio.jpg" alt="Bioderma Sensibio">
+            </div>
+            <div class="product-info">
+                <span class="brand">BIODERMA</span>
+                <h3>Bioderma Sensibio</h3>
+                <p>Gentle cleansing micellar water.</p>
+                <div class="product-price">550 EGP</div>
+                <div class="product-actions">
+                    <a href="#details14" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 15 -->
+        <article class="product-card">
+            <div class="product-image">
+                <img src="images/cerave-cream.jpg" alt="CeraVe Moisturizing Cream">
+            </div>
+            <div class="product-info">
+                <span class="brand">CERAVE</span>
+                <h3>CeraVe Moisturizing Cream</h3>
+                <p>Moisturizing cream for dry skin.</p>
+                <div class="product-price">650 EGP</div>
+                <div class="product-actions">
+                    <a href="#details15" class="view-btn">View Details</a>
+                    <a href="#cart" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</div>
+</section>
+
+<!-- COSMETICS -->
+<section class="cosmetics-section" id="cosmetics">
+<div class="container">
+    <div class="section-title">
+        <h2>Cosmetics Categories</h2>
+        <p>Everything you need for your daily beauty routine.</p>
+    </div>
+
+    <div class="category-grid">
+        <a href="#products" class="category-card">
+            <div class="icon">💇</div><h3>Hair Care</h3>
+        </a>
+        <a href="#products" class="category-card">
+            <div class="icon">🧴</div><h3>Skin Care</h3>
+        </a>
+        <a href="#products" class="category-card">
+            <div class="icon">✨</div><h3>Face Care</h3>
+        </a>
+        <a href="#products" class="category-card">
+            <div class="icon">🧼</div><h3>Body Care</h3>
+        </a>
+        <a href="#products" class="category-card">
+            <div class="icon">🫧</div><h3>Shampoo</h3>
+        </a>
+        <a href="#products" class="category-card">
+            <div class="icon">💧</div><h3>Conditioners</h3>
+        </a>
+        <a href="#products" class="category-card">
+            <div class="icon">🌿</div><h3>Hair Oils</h3>
+        </a>
+        <a href="#products" class="category-card">
+            <div class="icon">🌸</div><h3>Moisturizers</h3>
+        </a>
+        <a href="#products" class="category-card">
+            <div class="icon">☀️</div><h3>Sunscreen</h3>
+        </a>
+        <a href="#products" class="category-card">
+            <div class="icon">🪥</div><h3>Personal Care</h3>
+        </a>
+    </div>
+</div>
+</section>
+
+<!-- ABOUT -->
+<section class="about-section" id="about">
+<div class="container about-content">
+    <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1576602976047-174e57a47881?w=900"
+        alt="Pharmacy">
+    </div>
+
+    <div class="about-text">
+        <h2>About Our Pharmacy</h2>
+        <h3>Dr. Mohamed Hosny Pharmacy</h3>
+        <p><strong>Managed by Dr. Mahmoud Hany</strong></p>
+
+        <p>
+            We are committed to providing quality healthcare products,
+            cosmetics, and pharmaceutical services to our community.
+        </p>
+
+        <p>
+            Our mission is to make healthcare accessible,
+            provide excellent customer service, and help
+            our customers make informed choices.
+        </p>
+
+        <p>❤️ Your health and satisfaction are our priority.</p>
+
+        <a href="#contact" class="btn btn-primary">Get In Touch</a>
+    </div>
+</div>
+</section>
+
+<!-- CUSTOMER INFORMATION -->
+<section class="customer-section" id="customer">
+<div class="container">
+    <div class="section-title">
+        <h2>Customer Information</h2>
+        <p>Please provide your information to help us serve you better.</p>
+    </div>
+
+    <form class="form-container">
+        <div class="form-grid">
+
+            <div class="form-group full">
+                <label>Full Name *</label>
+                <input type="text" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Primary Phone Number *</label>
+                <input type="tel" placeholder="01XXXXXXXXX" required>
+            </div>
+
+            <div class="form-group">
+                <label>Alternative Phone Number</label>
+                <input type="tel" placeholder="Alternative number">
+            </div>
+
+            <div class="form-group full">
+                <label>Full Address *</label>
+                <input type="text" placeholder="Street, Area, City" required>
+            </div>
+
+            <div class="form-group full">
+                <label>Additional Notes</label>
+                <textarea placeholder="Write your notes here..."></textarea>
+            </div>
+
+        </div>
+
+        <button class="submit-btn" type="submit">Submit Information</button>
+        <p class="demo-note">Demo form: submission and data storage require backend functionality.</p>
+    </form>
+</div>
+</section>
+
+<!-- COMPLAINTS -->
+<section class="complaints-section" id="complaints">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Customer Complaints</h2>
+        <p>Your Feedback Matters to Us!</p>
+    </div>
+
+    <div class="complaint-phone">
+        <h3>📞 Complaints Hotline</h3>
+        <p>[INSERT COMPLAINTS PHONE NUMBER]</p>
+    </div>
+
+    <form class="form-container">
+        <div class="form-group">
+            <label>Customer Name *</label>
+            <input type="text" placeholder="Your name" required>
+        </div>
+
+        <div class="form-group">
+            <label>Phone Number *</label>
+            <input type="tel" placeholder="Your phone number" required>
+        </div>
+
+        <div class="form-group">
+            <label>Complaint Category</label>
+            <select>
+                <option>Product Quality</option>
+                <option>Customer Service</option>
+                <option>Delivery</option>
+                <option>Other</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Complaint Details *</label>
+            <textarea placeholder="Tell us about your experience..." required></textarea>
+        </div>
+
+        <button class="submit-btn" type="submit">Submit Complaint</button>
+        <p class="demo-note">This demonstration form does not send or store complaints.</p>
+    </form>
+</div>
+</section>
+
+<!-- SUPPORT -->
+<section class="support-section" id="support">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Customer Support</h2>
+        <p>We are always happy to help you.</p>
+    </div>
+
+    <div class="support-grid">
+
+        <div class="support-card">
+            <div class="icon">💬</div>
+            <h3>WhatsApp Support</h3>
+            <p>Contact us directly through WhatsApp.</p>
+            <a href="https://wa.me/201000000000" class="btn btn-primary">
+                Chat on WhatsApp
+            </a>
+        </div>
+
+        <div class="support-card">
+            <div class="icon">📞</div>
+            <h3>Call Pharmacy</h3>
+            <p>[INSERT PHARMACY PHONE NUMBER]</p>
+            <a href="tel:+201000000000" class="btn btn-primary">Call Us</a>
+        </div>
+
+        <div class="support-card">
+            <div class="icon">🕒</div>
+            <h3>Working Hours</h3>
+            <p>Daily: [INSERT WORKING HOURS]</p>
+            <p>Contact us to confirm availability.</p>
+        </div>
+
+    </div>
+
+    <div class="faq">
+        <div class="section-title">
+            <h2>Frequently Asked Questions</h2>
+        </div>
+
+        <details>
+            <summary>How can I order a product?</summary>
+            <p>You can contact the pharmacy directly to inquire about products and orders.</p>
+        </details>
+
+        <details>
+            <summary>Are all products available?</summary>
+            <p>Availability should be confirmed with our pharmacy team.</p>
+        </details>
+
+        <details>
+            <summary>Can I ask about product prices?</summary>
+            <p>Yes, contact our support team for the latest prices.</p>
+        </details>
+
+        <details>
+            <summary>How can I submit a complaint?</summary>
+            <p>Visit the Complaints section and fill in the complaint form.</p>
+        </details>
+    </div>
+
+</div>
+</section>
+
+<!-- SHOPPING CART -->
+<section class="cart-section" id="cart">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Shopping Cart 🛒</h2>
+        <p>Your selected products will appear here in the future functional version.</p>
+    </div>
+
+    <table class="cart-table">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Size</th>
+                <th>Quantity</th>
+                <th>Unit Price</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Sample Product</td>
+                <td>200 ml</td>
+                <td>1</td>
+                <td>200 EGP</td>
+                <td>200 EGP</td>
+                <td>Remove</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="cart-total">
+        <h3>Estimated Total: 200 EGP</h3>
+        <p class="demo-note">Sample display only. Cart calculations are not active.</p>
+        <a href="#products" class="btn btn-light">Continue Shopping</a>
+        <a href="#customer" class="btn btn-primary">Checkout</a>
+    </div>
+
+</div>
+</section>
+
+<!-- PRODUCT DETAILS -->
+<section class="product-details" id="details1">
+<div class="container">
+    <div class="section-title">
+        <h2>Product Details</h2>
+        <p>Capixy Hair Shampoo</p>
+    </div>
+
+    <div class="details-card">
+        <img src="images/capixy-shampoo.jpg" alt="Capixy Shampoo">
+
+        <div>
+            <h2>Capixy Hair Shampoo</h2>
+            <p>Brand: CAPIXY</p>
+            <p>A sample product description for hair cleansing and daily care.</p>
+
+            <h3>Benefits</h3>
+            <ul>
+                <li>Hair cleansing.</li>
+                <li>Daily hair care.</li>
+                <li>Easy-to-use formula.</li>
+            </ul>
+
+            <h3>How to Use</h3>
+            <p>Follow the instructions printed on the product packaging.</p>
+
+            <h3>Available Sizes & Sample Prices</h3>
+            <label class="size-option" tabindex="0">100 ml - 120 EGP</label>
+            <label class="size-option" tabindex="0">200 ml - 200 EGP</label>
+            <label class="size-option" tabindex="0">400 ml - 350 EGP</label>
+
+            <p style="margin:15px 0;">Availability: Please confirm with pharmacy.</p>
+
+            <label>Quantity:</label>
+            <input class="quantity" type="number" value="1" min="1">
+
+            <br><br>
+            <a href="#cart" class="btn btn-primary">Add to Cart</a>
+            <a href="#products" class="btn btn-light">Back to Products</a>
+
+            <p class="demo-note">Size selection is visual only. Automatic price changes require JavaScript.</p>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" style="background:var(--pink);">
+<div class="container">
+    <div class="section-title">
+        <h2>Contact Us</h2>
+        <p>We would love to hear from you.</p>
+    </div>
+
+    <div class="support-grid">
+        <div class="support-card">
+            <div class="icon">📍</div>
+            <h3>Our Location</h3>
+            <p>[INSERT PHARMACY ADDRESS]</p>
+        </div>
+
+        <div class="support-card">
+            <div class="icon">📞</div>
+            <h3>Phone Number</h3>
+            <p>[INSERT PHARMACY PHONE]</p>
+        </div>
+
+        <div class="support-card">
+            <div class="icon">💬</div>
+            <h3>WhatsApp</h3>
+            <a href="https://wa.me/201000000000" class="btn btn-primary">Contact Us</a>
+        </div>
+    </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+
+    <div class="footer-grid">
+
+        <div>
+            <h2>Dr. Mohamed Hosny Pharmacy</h2>
+            <h3 style="color:var(--gold);font-weight:normal;">
+                Managed by Dr. Mahmoud Hany
+            </h3>
+            <p>
+                Your trusted destination for healthcare,
+                cosmetics, and pharmaceutical services.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="#home">Home</a>
+            <a href="#products">Products</a>
+            <a href="#cosmetics">Cosmetics</a>
+            <a href="#about">About Us</a>
+            <a href="#support">Support</a>
+            <a href="#contact">Contact Us</a>
+        </div>
+
+        <div>
+            <h3>Contact Information</h3>
+            <p>📞 [INSERT PHONE NUMBER]</p>
+            <p>💬 [INSERT WHATSAPP NUMBER]</p>
+            <p>📋 [INSERT COMPLAINTS NUMBER]</p>
+            <p>🕒 [INSERT WORKING HOURS]</p>
+        </div>
+
+    </div>
+
+    <div class="copyright">
+        © 2026 Dr. Mohamed Hosny Pharmacy. All Rights Reserved.
+    </div>
+
+</div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/201000000000"
+class="whatsapp" target="_blank" aria-label="WhatsApp">☏</a>
+
+</body>
+</html>
