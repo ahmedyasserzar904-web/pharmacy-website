@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products | Dr. Mohamed Hosny Pharmacy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="header-top">
+        Welcome to Dr. Mohamed Hosny Pharmacy | Your Health Is Our Priority
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <h2>Dr. Mohamed Hosny</h2>
+            <p>Managed by Dr. Mahmoud Hany</p>
+        </a>
+
+        <input type="checkbox" id="menu" class="menu-toggle">
+        <label for="menu" class="menu-label">☰</label>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html" class="active">Products</a>
+            <a href="contact.html">Contact & Support</a>
+            <a href="cart.html">🛒 Cart</a>
+        </div>
+    </nav>
+</header>
+
+<!-- PRODUCTS -->
+<section class="products-section page-section" id="products">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Our Products</h2>
+        <p>Discover our collection of healthcare and beauty products.</p>
+    </div>
+
+    <div class="search-box">
+        <input type="search" placeholder="Search for a product or brand...">
+        <button type="button">🔍 Search</button>
+    </div>
+
+    <!-- PURE CSS FILTER CONTROLS -->
+    <input type="radio" name="filter" id="f-all" class="filter-radio" checked>
+    <input type="radio" name="filter" id="f-hair" class="filter-radio">
+    <input type="radio" name="filter" id="f-skin" class="filter-radio">
+    <input type="radio" name="filter" id="f-body" class="filter-radio">
+    <input type="radio" name="filter" id="f-shampoo" class="filter-radio">
+    <input type="radio" name="filter" id="f-moisturizers" class="filter-radio">
+
+    <div class="filters">
+        <label for="f-all" class="filter">All Products</label>
+        <label for="f-hair" class="filter">Hair Care</label>
+        <label for="f-skin" class="filter">Skin Care</label>
+        <label for="f-body" class="filter">Body Care</label>
+        <label for="f-shampoo" class="filter">Shampoo</label>
+        <label for="f-moisturizers" class="filter">Moisturizers</label>
+    </div>
+
+    <p class="price-note">
+        * All displayed prices are sample placeholders in EGP and can be edited.
+    </p>
+
+    <div class="product-grid">
+
+        <!-- 1 -->
+        <article class="product-card hair shampoo">
+            <div class="product-image">
+                <img src="images/capixy-shampoo.jpg" alt="Capixy Hair Shampoo">
+            </div>
+            <div class="product-info">
+                <span class="brand">CAPIXY</span>
+                <h3>Capixy Hair Shampoo</h3>
+                <p>Hair cleansing and care shampoo.</p>
+                <div class="product-price">250 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 2 -->
+        <article class="product-card hair moisturizers">
+            <div class="product-image">
+                <img src="images/clary-cream.jpg" alt="Clary Hair Cream">
+            </div>
+            <div class="product-info">
+                <span class="brand">CLARY</span>
+                <h3>Clary Hair Cream</h3>
+                <p>Hair moisturizing cream.</p>
+                <div class="product-price">180 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 3 -->
+        <article class="product-card hair">
+            <div class="product-image">
+                <img src="images/nebula-serum.jpg" alt="Nebula Hair Serum">
+            </div>
+            <div class="product-info">
+                <span class="brand">NEBULA</span>
+                <h3>Nebula Hair Serum</h3>
+                <p>Hair serum for daily hair care.</p>
+                <div class="product-price">220 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 4 -->
+        <article class="product-card body moisturizers">
+            <div class="product-image">
+                <img src="images/dove-lotion.jpg" alt="Dove Body Lotion">
+            </div>
+            <div class="product-info">
+                <span class="brand">DOVE</span>
+                <h3>Dove Body Lotion</h3>
+                <p>Daily body moisturizing lotion.</p>
+                <div class="product-price">190 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 5 -->
+        <article class="product-card hair">
+            <div class="product-image">
+                <img src="images/strongville-spray.jpg" alt="Strongville Hair Spray">
+            </div>
+            <div class="product-info">
+                <span class="brand">STRONGVILLE</span>
+                <h3>Strongville Hair Spray</h3>
+                <p>Hair styling and care product.</p>
+                <div class="product-price">280 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 6 -->
+        <article class="product-card skin body moisturizers">
+            <div class="product-image">
+                <img src="images/nivea-cream.jpg" alt="Nivea Soft Cream">
+            </div>
+            <div class="product-info">
+                <span class="brand">NIVEA</span>
+                <h3>Nivea Soft Cream</h3>
+                <p>Light moisturizing face and body cream.</p>
+                <div class="product-price">150 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 7 -->
+        <article class="product-card skin">
+            <div class="product-image">
+                <img src="images/garnier-micellar.jpg" alt="Garnier Micellar Water">
+            </div>
+            <div class="product-info">
+                <span class="brand">GARNIER</span>
+                <h3>Garnier Micellar Water</h3>
+                <p>Facial cleansing water.</p>
+                <div class="product-price">230 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 8 -->
+        <article class="product-card hair">
+            <div class="product-image">
+                <img src="images/loreal-conditioner.jpg" alt="L'Oreal Hair Conditioner">
+            </div>
+            <div class="product-info">
+                <span class="brand">L'OREAL</span>
+                <h3>L'Oreal Hair Conditioner</h3>
+                <p>Hair conditioning and softness.</p>
+                <div class="product-price">320 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 9 -->
+        <article class="product-card skin moisturizers">
+            <div class="product-image">
+                <img src="images/eva-cream.jpg" alt="Eva Skin Clinic Cream">
+            </div>
+            <div class="product-info">
+                <span class="brand">EVA</span>
+                <h3>Eva Skin Clinic Cream</h3>
+                <p>Daily skincare moisturizing cream.</p>
+                <div class="product-price">170 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 10 -->
+        <article class="product-card skin body moisturizers">
+            <div class="product-image">
+                <img src="images/vaseline-jelly.jpg" alt="Vaseline Petroleum Jelly">
+            </div>
+            <div class="product-info">
+                <span class="brand">VASELINE</span>
+                <h3>Vaseline Petroleum Jelly</h3>
+                <p>Classic skin protection and moisture.</p>
+                <div class="product-price">100 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 11 -->
+        <article class="product-card body moisturizers">
+            <div class="product-image">
+                <img src="images/johnsons-oil.jpg" alt="Johnson's Baby Oil">
+            </div>
+            <div class="product-info">
+                <span class="brand">JOHNSON'S</span>
+                <h3>Johnson's Baby Oil</h3>
+                <p>Gentle body moisturizing oil.</p>
+                <div class="product-price">140 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 12 -->
+        <article class="product-card hair shampoo">
+            <div class="product-image">
+                <img src="images/pantene-shampoo.jpg" alt="Pantene Shampoo">
+            </div>
+            <div class="product-info">
+                <span class="brand">PANTENE</span>
+                <h3>Pantene Shampoo</h3>
+                <p>Daily shampoo for hair cleansing.</p>
+                <div class="product-price">160 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 13 -->
+        <article class="product-card hair shampoo">
+            <div class="product-image">
+                <img src="images/head-shoulders-shampoo.jpg" alt="Head and Shoulders Anti-Dandruff Shampoo">
+            </div>
+            <div class="product-info">
+                <span class="brand">HEAD & SHOULDERS</span>
+                <h3>Anti-Dandruff Shampoo</h3>
+                <p>Anti-dandruff hair cleansing shampoo.</p>
+                <div class="product-price">210 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 14 -->
+        <article class="product-card skin">
+            <div class="product-image">
+                <img src="images/bioderma-sensibio.jpg" alt="Bioderma Sensibio">
+            </div>
+            <div class="product-info">
+                <span class="brand">BIODERMA</span>
+                <h3>Bioderma Sensibio</h3>
+                <p>Gentle cleansing micellar water.</p>
+                <div class="product-price">550 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+        <!-- 15 -->
+        <article class="product-card skin body moisturizers">
+            <div class="product-image">
+                <img src="images/cerave-cream.jpg" alt="CeraVe Moisturizing Cream">
+            </div>
+            <div class="product-info">
+                <span class="brand">CERAVE</span>
+                <h3>CeraVe Moisturizing Cream</h3>
+                <p>Moisturizing cream for dry skin.</p>
+                <div class="product-price">650 EGP</div>
+                <div class="product-actions">
+                    <a href="product-details.html" class="view-btn">View Details</a>
+                    <a href="cart.html" class="cart-btn">Add to Cart</a>
+                </div>
+            </div>
+        </article>
+
+    </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+    <div class="footer-grid">
+        <div>
+            <h2>Dr. Mohamed Hosny Pharmacy</h2>
+            <h3 style="color:var(--gold);font-weight:normal;">
+                Managed by Dr. Mahmoud Hany
+            </h3>
+            <p>
+                Your trusted destination for healthcare,
+                cosmetics, and pharmaceutical services.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="index.html#cosmetics">Cosmetics</a>
+            <a href="index.html#about">About Us</a>
+            <a href="contact.html">Contact & Support</a>
+            <a href="cart.html">Shopping Cart</a>
+        </div>
+
+        <div>
+            <h3>Contact Information</h3>
+            <p>📞 [INSERT PHONE NUMBER]</p>
+            <p>💬 [INSERT WHATSAPP NUMBER]</p>
+            <p>📋 [INSERT COMPLAINTS NUMBER]</p>
+            <p>🕒 [INSERT WORKING HOURS]</p>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © 2026 Dr. Mohamed Hosny Pharmacy. All Rights Reserved.
+    </div>
+</div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/201000000000"
+class="whatsapp" target="_blank" aria-label="WhatsApp">☏</a>
+
+</body>
+</html>

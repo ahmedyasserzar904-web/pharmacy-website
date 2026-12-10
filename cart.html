@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Cart | Dr. Mohamed Hosny Pharmacy</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <div class="header-top">
+        Welcome to Dr. Mohamed Hosny Pharmacy | Your Health Is Our Priority
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <h2>Dr. Mohamed Hosny</h2>
+            <p>Managed by Dr. Mahmoud Hany</p>
+        </a>
+
+        <input type="checkbox" id="menu" class="menu-toggle">
+        <label for="menu" class="menu-label">☰</label>
+
+        <div class="nav-links">
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="contact.html">Contact & Support</a>
+            <a href="cart.html" class="active">🛒 Cart</a>
+        </div>
+    </nav>
+</header>
+
+<!-- SHOPPING CART & CUSTOMER DETAILS -->
+<section class="cart-section page-section" id="cart">
+<div class="container">
+
+    <div class="section-title">
+        <h2>Shopping Cart 🛒</h2>
+        <p>Review your selected products and complete your delivery details below.</p>
+    </div>
+
+    <table class="cart-table">
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Size</th>
+                <th>Quantity</th>
+                <th>Unit Price</th>
+                <th>Total</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>Sample Product</td>
+                <td>200 ml</td>
+                <td>1</td>
+                <td>200 EGP</td>
+                <td>200 EGP</td>
+                <td>Remove</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <div class="cart-total">
+        <h3>Estimated Total: 200 EGP</h3>
+        <a href="products.html" class="btn btn-light">Continue Shopping</a>
+    </div>
+
+    <!-- CUSTOMER INFORMATION FORM -->
+    <div class="section-title" id="customer">
+        <h2>Customer Information</h2>
+        <p>Please provide your delivery details to complete your order.</p>
+    </div>
+
+    <form class="form-container">
+        <div class="form-grid">
+
+            <div class="form-group full">
+                <label>Full Name *</label>
+                <input type="text" placeholder="Enter your full name" required>
+            </div>
+
+            <div class="form-group">
+                <label>Primary Phone Number *</label>
+                <input type="tel" placeholder="01XXXXXXXXX" required>
+            </div>
+
+            <div class="form-group">
+                <label>Alternative Phone Number</label>
+                <input type="tel" placeholder="Alternative number">
+            </div>
+
+            <div class="form-group full">
+                <label>Full Address *</label>
+                <input type="text" placeholder="Street, Area, City" required>
+            </div>
+
+            <div class="form-group full">
+                <label>Additional Notes</label>
+                <textarea placeholder="Write your notes here..."></textarea>
+            </div>
+
+        </div>
+
+        <button class="submit-btn" type="submit">Confirm Order</button>
+    </form>
+
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+<div class="container">
+    <div class="footer-grid">
+        <div>
+            <h2>Dr. Mohamed Hosny Pharmacy</h2>
+            <h3 style="color:var(--gold);font-weight:normal;">
+                Managed by Dr. Mahmoud Hany
+            </h3>
+            <p>
+                Your trusted destination for healthcare,
+                cosmetics, and pharmaceutical services.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Quick Links</h3>
+            <a href="index.html">Home</a>
+            <a href="products.html">Products</a>
+            <a href="index.html#cosmetics">Cosmetics</a>
+            <a href="index.html#about">About Us</a>
+            <a href="contact.html">Contact & Support</a>
+            <a href="cart.html">Shopping Cart</a>
+        </div>
+
+        <div>
+            <h3>Contact Information</h3>
+            <p>📞 [INSERT PHONE NUMBER]</p>
+            <p>💬 [INSERT WHATSAPP NUMBER]</p>
+            <p>📋 [INSERT COMPLAINTS NUMBER]</p>
+            <p>🕒 [INSERT WORKING HOURS]</p>
+        </div>
+    </div>
+
+    <div class="copyright">
+        © 2026 Dr. Mohamed Hosny Pharmacy. All Rights Reserved.
+    </div>
+</div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/201000000000"
+class="whatsapp" target="_blank" aria-label="WhatsApp">☏</a>
+
+</body>
+</html>
